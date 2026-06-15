@@ -1,0 +1,2823 @@
+{
+  "categories": {
+    "Earphones": {
+      "products": {
+        "ear_001": {
+          "brand": "boAt",
+          "features": [
+            "IPX4",
+            "Low Latency Mode"
+          ],
+          "name": "boAt Airdopes 141",
+          "price": {
+            "current": 1199,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 1499
+              },
+              {
+                "date": "2025-05-20",
+                "price": 1199
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_002"
+          ],
+          "specs": {
+            "battery": "42 hours with case",
+            "bluetooth": "5.0",
+            "noiseCancellation": "Passive",
+            "type": "TWS"
+          },
+          "tags": [
+            "Budget",
+            "TWS",
+            "Music"
+          ]
+        },
+        "ear_002": {
+          "brand": "OnePlus",
+          "features": [
+            "ANC",
+            "Bass Boost",
+            "Fast Pair"
+          ],
+          "name": "OnePlus Nord Buds 2",
+          "price": {
+            "current": 2999,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 3499
+              },
+              {
+                "date": "2025-05-28",
+                "price": 2999
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_001"
+          ],
+          "specs": {
+            "battery": "38 hours",
+            "bluetooth": "5.2",
+            "noiseCancellation": "ANC",
+            "type": "TWS"
+          },
+          "tags": [
+            "ANC",
+            "Music",
+            "Workout"
+          ]
+        },
+        "ear_003": {
+          "brand": "JBL",
+          "features": [
+            "Pure Bass Sound",
+            "Speed Charge"
+          ],
+          "name": "JBL Tune 230NC TWS",
+          "price": {
+            "current": 4999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 5499
+              },
+              {
+                "date": "2025-05-25",
+                "price": 4999
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_004"
+          ],
+          "specs": {
+            "battery": "40 hours with case",
+            "bluetooth": "5.2",
+            "noiseCancellation": "Active",
+            "type": "TWS"
+          },
+          "tags": [
+            "Premium",
+            "ANC",
+            "Music"
+          ]
+        },
+        "ear_004": {
+          "brand": "Sony",
+          "features": [
+            "Noise Cancelling",
+            "Ambient Sound Mode"
+          ],
+          "name": "Sony WF-C700N",
+          "price": {
+            "current": 8990,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 9990
+              },
+              {
+                "date": "2025-05-18",
+                "price": 8990
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_003"
+          ],
+          "specs": {
+            "battery": "20 hours with ANC",
+            "bluetooth": "5.2",
+            "noiseCancellation": "Active",
+            "type": "TWS"
+          },
+          "tags": [
+            "Premium",
+            "ANC",
+            "Travel"
+          ]
+        },
+        "ear_005": {
+          "brand": "Realme",
+          "features": [
+            "20ms Super Low Latency",
+            "IPX5"
+          ],
+          "name": "Realme Buds Air 3S",
+          "price": {
+            "current": 2499,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 2799
+              },
+              {
+                "date": "2025-05-10",
+                "price": 2499
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_001"
+          ],
+          "specs": {
+            "battery": "30 hours with case",
+            "bluetooth": "5.3",
+            "noiseCancellation": "AI ENC",
+            "type": "TWS"
+          },
+          "tags": [
+            "Gaming",
+            "Budget",
+            "TWS"
+          ]
+        },
+        "ear_006": {
+          "brand": "Sennheiser",
+          "features": [
+            "High-end Audio",
+            "Customizable Touch Controls"
+          ],
+          "name": "Sennheiser Momentum True Wireless 3",
+          "price": {
+            "current": 21990,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 23990
+              },
+              {
+                "date": "2025-05-22",
+                "price": 21990
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_004"
+          ],
+          "specs": {
+            "battery": "28 hours with case",
+            "bluetooth": "5.2",
+            "noiseCancellation": "Adaptive ANC",
+            "type": "TWS"
+          },
+          "tags": [
+            "Audiophile",
+            "Premium",
+            "ANC"
+          ]
+        },
+        "ear_007": {
+          "brand": "Boult Audio",
+          "features": [
+            "Zen Mode ANC",
+            "Combat Mode (Low Latency)"
+          ],
+          "name": "Boult Audio Z40",
+          "price": {
+            "current": 1399,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 1799
+              },
+              {
+                "date": "2025-05-05",
+                "price": 1399
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_001"
+          ],
+          "specs": {
+            "battery": "60 hours with case",
+            "bluetooth": "5.3",
+            "noiseCancellation": "ENC",
+            "type": "TWS"
+          },
+          "tags": [
+            "Budget",
+            "Gaming",
+            "Battery"
+          ]
+        },
+        "ear_008": {
+          "brand": "Bose",
+          "features": [
+            "World-class Noise Cancellation",
+            "Comfortable Fit"
+          ],
+          "name": "Bose QuietComfort Earbuds II",
+          "price": {
+            "current": 25900,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 26900
+              },
+              {
+                "date": "2025-05-29",
+                "price": 25900
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_006"
+          ],
+          "specs": {
+            "battery": "24 hours with case",
+            "bluetooth": "5.3",
+            "noiseCancellation": "Active",
+            "type": "TWS"
+          },
+          "tags": [
+            "Premium",
+            "ANC",
+            "Travel"
+          ]
+        },
+        "ear_009": {
+          "brand": "Nothing",
+          "features": [
+            "Unique Transparent Design",
+            "Active Noise Cancellation"
+          ],
+          "name": "Nothing Ear (2)",
+          "price": {
+            "current": 9999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 10999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 9999
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_003"
+          ],
+          "specs": {
+            "battery": "36 hours with case",
+            "bluetooth": "5.3",
+            "noiseCancellation": "ANC",
+            "type": "TWS"
+          },
+          "tags": [
+            "Unique Design",
+            "ANC",
+            "Music"
+          ]
+        },
+        "ear_010": {
+          "brand": "Skullcandy",
+          "features": [
+            "Crusher Bass",
+            "Personal Sound"
+          ],
+          "name": "Skullcandy Crusher ANC 2",
+          "price": {
+            "current": 13999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 14999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 13999
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_004"
+          ],
+          "specs": {
+            "battery": "50 hours with ANC",
+            "bluetooth": "5.2",
+            "noiseCancellation": "Active",
+            "type": "Over-Ear"
+          },
+          "tags": [
+            "Bass",
+            "Music",
+            "Over-Ear"
+          ]
+        },
+        "ear_011": {
+          "brand": "Philips",
+          "features": [
+            "Hi-Res Audio",
+            "Comfortable Design"
+          ],
+          "name": "Philips Fidelio X3",
+          "price": {
+            "current": 39999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 42999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 39999
+              }
+            ]
+          },
+          "similarProducts": [
+            "ear_010"
+          ],
+          "specs": {
+            "battery": "N/A",
+            "bluetooth": "N/A",
+            "noiseCancellation": "N/A",
+            "type": "Over-Ear"
+          },
+          "tags": [
+            "Audiophile",
+            "Hi-Res",
+            "Open-back"
+          ]
+        }
+      }
+    },
+    "HardDrive": {
+      "products": {
+        "hdd_001": {
+          "brand": "Seagate",
+          "features": [
+            "Plug & Play",
+            "Portable"
+          ],
+          "name": "Seagate 1TB External HDD",
+          "price": {
+            "current": 3499,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 3699
+              },
+              {
+                "date": "2025-05-10",
+                "price": 3499
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_002"
+          ],
+          "specs": {
+            "capacity": "1TB",
+            "interface": "USB 3.0",
+            "speed": "120MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Backup",
+            "Budget"
+          ]
+        },
+        "hdd_002": {
+          "brand": "Western Digital",
+          "features": [
+            "Password Protection",
+            "WD Backup Software"
+          ],
+          "name": "WD My Passport 1TB",
+          "price": {
+            "current": 3699,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 3999
+              },
+              {
+                "date": "2025-05-21",
+                "price": 3699
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_001"
+          ],
+          "specs": {
+            "capacity": "1TB",
+            "interface": "USB 3.0",
+            "speed": "130MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Secure",
+            "Portable"
+          ]
+        },
+        "hdd_003": {
+          "brand": "Toshiba",
+          "features": [
+            "Sleek Design",
+            "Shock Sensor"
+          ],
+          "name": "Toshiba Canvio Basics 2TB",
+          "price": {
+            "current": 5499,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 5999
+              },
+              {
+                "date": "2025-05-18",
+                "price": 5499
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_004"
+          ],
+          "specs": {
+            "capacity": "2TB",
+            "interface": "USB 3.0",
+            "speed": "140MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Large Storage",
+            "Portable"
+          ]
+        },
+        "hdd_004": {
+          "brand": "Transcend",
+          "features": [
+            "Military-grade Shock Resistance",
+            "One Touch Auto-Backup"
+          ],
+          "name": "Transcend StoreJet 25M3 2TB",
+          "price": {
+            "current": 6199,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 6599
+              },
+              {
+                "date": "2025-05-25",
+                "price": 6199
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_003"
+          ],
+          "specs": {
+            "capacity": "2TB",
+            "interface": "USB 3.1",
+            "speed": "150MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Rugged",
+            "Backup",
+            "Portable"
+          ]
+        },
+        "hdd_005": {
+          "brand": "LaCie",
+          "features": [
+            "Thunderbolt compatible",
+            "Rugged Design"
+          ],
+          "name": "LaCie Rugged Mini 4TB",
+          "price": {
+            "current": 15999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 16999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 15999
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_006"
+          ],
+          "specs": {
+            "capacity": "4TB",
+            "interface": "USB 3.0, Thunderbolt",
+            "speed": "130MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Professional",
+            "Rugged",
+            "Large Storage"
+          ]
+        },
+        "hdd_006": {
+          "brand": "G-Technology",
+          "features": [
+            "All-aluminum enclosure",
+            "High-speed data transfer"
+          ],
+          "name": "G-Technology G-Drive Mobile USB-C 1TB",
+          "price": {
+            "current": 9999,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 10499
+              },
+              {
+                "date": "2025-05-10",
+                "price": 9999
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_005"
+          ],
+          "specs": {
+            "capacity": "1TB",
+            "interface": "USB-C",
+            "speed": "140MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Professional",
+            "Portable",
+            "Design"
+          ]
+        },
+        "hdd_007": {
+          "brand": "Western Digital",
+          "features": [
+            "RAID-optimized WD Red drives",
+            "Cloud backup"
+          ],
+          "name": "WD My Cloud Home Duo 8TB",
+          "price": {
+            "current": 24999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 26999
+              },
+              {
+                "date": "2025-05-22",
+                "price": 24999
+              }
+            ]
+          },
+          "similarProducts": [],
+          "specs": {
+            "capacity": "8TB",
+            "interface": "Gigabit Ethernet",
+            "speed": "Network Speed",
+            "type": "Network Attached Storage (NAS)"
+          },
+          "tags": [
+            "NAS",
+            "Cloud",
+            "Backup",
+            "Large Storage"
+          ]
+        },
+        "hdd_008": {
+          "brand": "Seagate",
+          "features": [
+            "Gaming focused",
+            "USB-powered"
+          ],
+          "name": "Seagate Game Drive for Xbox 2TB",
+          "price": {
+            "current": 7999,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 8499
+              },
+              {
+                "date": "2025-05-05",
+                "price": 7999
+              }
+            ]
+          },
+          "similarProducts": [],
+          "specs": {
+            "capacity": "2TB",
+            "interface": "USB 3.0",
+            "speed": "120MB/s",
+            "type": "HDD"
+          },
+          "tags": [
+            "Gaming",
+            "Xbox",
+            "Portable"
+          ]
+        },
+        "hdd_009": {
+          "brand": "Kingston",
+          "features": [
+            "Encrypted",
+            "FIPS 197 Certified"
+          ],
+          "name": "Kingston IronKey D300S 32GB (Encrypted)",
+          "price": {
+            "current": 4999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 5299
+              },
+              {
+                "date": "2025-05-28",
+                "price": 4999
+              }
+            ]
+          },
+          "similarProducts": [],
+          "specs": {
+            "capacity": "32GB",
+            "interface": "USB 3.0",
+            "speed": "Up to 250MB/s (Read)",
+            "type": "Encrypted USB Drive"
+          },
+          "tags": [
+            "Secure",
+            "Portable",
+            "Data Protection"
+          ]
+        },
+        "hdd_010": {
+          "brand": "SanDisk",
+          "features": [
+            "Compact",
+            "Drop Protection"
+          ],
+          "name": "SanDisk Extreme Portable SSD V2 1TB",
+          "price": {
+            "current": 9999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 10999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 9999
+              }
+            ]
+          },
+          "similarProducts": [],
+          "specs": {
+            "capacity": "1TB",
+            "interface": "USB 3.2 Gen 2",
+            "speed": "Up to 1050MB/s (Read)",
+            "type": "SSD"
+          },
+          "tags": [
+            "SSD",
+            "Portable",
+            "Fast",
+            "Rugged"
+          ]
+        },
+        "hdd_011": {
+          "brand": "Crucial",
+          "features": [
+            "NVMe Performance",
+            "Pocket-sized"
+          ],
+          "name": "Crucial X6 Portable SSD 500GB",
+          "price": {
+            "current": 4999,
+            "priceHistory": [
+              {
+                "date": "2025-04-25",
+                "price": 5499
+              },
+              {
+                "date": "2025-05-20",
+                "price": 4999
+              }
+            ]
+          },
+          "similarProducts": [
+            "hdd_010"
+          ],
+          "specs": {
+            "capacity": "500GB",
+            "interface": "USB 3.2 Gen 2",
+            "speed": "Up to 800MB/s (Read)",
+            "type": "SSD"
+          },
+          "tags": [
+            "SSD",
+            "Portable",
+            "Budget"
+          ]
+        }
+      }
+    },
+    "Laptop": {
+      "products": {
+        "laptop_001": {
+          "brand": "Dell",
+          "features": [
+            "Backlit Keyboard",
+            "FHD Display",
+            "Wi-Fi 6"
+          ],
+          "name": "Dell Inspiron 14 5410",
+          "price": {
+            "currency": "INR",
+            "current": 59999,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 64999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 59999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Great for office tasks and college.",
+              "date": "2025-05-16",
+              "rating": 4,
+              "title": "Reliable performance",
+              "user": "user_101"
+            }
+          ],
+          "similarProducts": [
+            "laptop_002"
+          ],
+          "specs": {
+            "battery": "6 hours",
+            "graphics": "Intel Iris Xe",
+            "os": "Windows 11",
+            "processor": "Intel Core i5-1135G7",
+            "ram": "16GB",
+            "screenSize": "14 inch",
+            "storage": "512GB SSD"
+          },
+          "tags": [
+            "Work",
+            "Windows",
+            "Student"
+          ]
+        },
+        "laptop_002": {
+          "brand": "HP",
+          "features": [
+            "Touchscreen",
+            "Convertible",
+            "Wi-Fi 6"
+          ],
+          "name": "HP Pavilion x360",
+          "price": {
+            "currency": "INR",
+            "current": 57999,
+            "priceHistory": [
+              {
+                "date": "2025-04-25",
+                "price": 60999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 57999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Perfect for design students.",
+              "date": "2025-05-18",
+              "rating": 4.5,
+              "title": "Stylus is useful",
+              "user": "user_102"
+            }
+          ],
+          "similarProducts": [
+            "laptop_001"
+          ],
+          "specs": {
+            "battery": "7 hours",
+            "graphics": "Intel Iris Xe",
+            "os": "Windows 11",
+            "processor": "Intel Core i5-1235U",
+            "ram": "8GB",
+            "screenSize": "14 inch",
+            "storage": "512GB SSD"
+          },
+          "tags": [
+            "Work",
+            "Convertible",
+            "Stylus"
+          ]
+        },
+        "laptop_003": {
+          "brand": "Lenovo",
+          "features": [
+            "Thin & Light",
+            "Rapid Charge",
+            "Dolby Audio"
+          ],
+          "name": "Lenovo IdeaPad Slim 3",
+          "price": {
+            "currency": "INR",
+            "current": 42999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 45999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 42999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Good for everyday use, very portable.",
+              "date": "2025-05-22",
+              "rating": 4,
+              "title": "Great value",
+              "user": "user_105"
+            }
+          ],
+          "similarProducts": [
+            "laptop_001"
+          ],
+          "specs": {
+            "battery": "8 hours",
+            "graphics": "Integrated AMD Radeon",
+            "os": "Windows 11 Home",
+            "processor": "AMD Ryzen 5 5500U",
+            "ram": "8GB",
+            "screenSize": "15.6 inch",
+            "storage": "256GB SSD"
+          },
+          "tags": [
+            "Student",
+            "Budget",
+            "Portable"
+          ]
+        },
+        "laptop_004": {
+          "brand": "Acer",
+          "features": [
+            "NVIDIA GeForce RTX 3050",
+            "144Hz Display",
+            "CoolBoost Technology"
+          ],
+          "name": "Acer Nitro 5",
+          "price": {
+            "currency": "INR",
+            "current": 79999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 84999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 79999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Runs most games smoothly. Good cooling.",
+              "date": "2025-05-28",
+              "rating": 4.5,
+              "title": "Excellent Gaming Laptop",
+              "user": "user_106"
+            }
+          ],
+          "similarProducts": [
+            "laptop_005"
+          ],
+          "specs": {
+            "battery": "4 hours",
+            "graphics": "NVIDIA GeForce RTX 3050",
+            "os": "Windows 11 Home",
+            "processor": "Intel Core i5-11400H",
+            "ram": "8GB DDR4",
+            "screenSize": "15.6 inch",
+            "storage": "512GB SSD"
+          },
+          "tags": [
+            "Gaming",
+            "High Performance",
+            "Windows"
+          ]
+        },
+        "laptop_005": {
+          "brand": "ASUS",
+          "features": [
+            "Ryzen 7 Processor",
+            "GeForce RTX 3060",
+            "MIL-STD-810H durability"
+          ],
+          "name": "ASUS TUF Gaming F15",
+          "price": {
+            "currency": "INR",
+            "current": 95999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 99999
+              },
+              {
+                "date": "2025-05-18",
+                "price": 95999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Very sturdy and powerful for gaming and editing.",
+              "date": "2025-05-20",
+              "rating": 4.7,
+              "title": "Solid Gaming Beast",
+              "user": "user_107"
+            }
+          ],
+          "similarProducts": [
+            "laptop_004"
+          ],
+          "specs": {
+            "battery": "5 hours",
+            "graphics": "NVIDIA GeForce RTX 3060",
+            "os": "Windows 11 Home",
+            "processor": "AMD Ryzen 7 4800H",
+            "ram": "16GB DDR4",
+            "screenSize": "15.6 inch",
+            "storage": "1TB SSD"
+          },
+          "tags": [
+            "Gaming",
+            "High Performance",
+            "Durability"
+          ]
+        },
+        "laptop_006": {
+          "brand": "Apple",
+          "features": [
+            "M1 Chip",
+            "Retina Display",
+            "Fanless Design"
+          ],
+          "name": "Apple MacBook Air M1",
+          "price": {
+            "currency": "INR",
+            "current": 89900,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 92900
+              },
+              {
+                "date": "2025-05-29",
+                "price": 89900
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Incredibly fast and great battery life. Perfect for creative work.",
+              "date": "2025-05-30",
+              "rating": 4.8,
+              "title": "Game Changer",
+              "user": "user_108"
+            }
+          ],
+          "similarProducts": [
+            "laptop_007"
+          ],
+          "specs": {
+            "battery": "15 hours",
+            "graphics": "Apple M1 7-core GPU",
+            "os": "macOS",
+            "processor": "Apple M1",
+            "ram": "8GB Unified Memory",
+            "screenSize": "13.3 inch",
+            "storage": "256GB SSD"
+          },
+          "tags": [
+            "Premium",
+            "Work",
+            "Student",
+            "macOS"
+          ]
+        },
+        "laptop_007": {
+          "brand": "Microsoft",
+          "features": [
+            "PixelSense Touchscreen",
+            "Surface Pen support",
+            "Lightweight"
+          ],
+          "name": "Microsoft Surface Laptop Go 2",
+          "price": {
+            "currency": "INR",
+            "current": 65999,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 69999
+              },
+              {
+                "date": "2025-05-05",
+                "price": 65999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Compact and perfect for on-the-go productivity.",
+              "date": "2025-05-07",
+              "rating": 4.3,
+              "title": "Portable Productivity",
+              "user": "user_109"
+            }
+          ],
+          "similarProducts": [
+            "laptop_002"
+          ],
+          "specs": {
+            "battery": "13.5 hours",
+            "graphics": "Intel Iris Xe Graphics",
+            "os": "Windows 11 Home",
+            "processor": "Intel Core i5-1135G7",
+            "ram": "8GB LPDDR4x",
+            "screenSize": "12.4 inch",
+            "storage": "256GB SSD"
+          },
+          "tags": [
+            "Portable",
+            "Work",
+            "Touchscreen"
+          ]
+        },
+        "laptop_008": {
+          "brand": "HP",
+          "features": [
+            "IPS Micro-Edge Display",
+            "Bang & Olufsen Audio",
+            "Fingerprint Reader"
+          ],
+          "name": "HP Envy x360 15",
+          "price": {
+            "currency": "INR",
+            "current": 84999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 88999
+              },
+              {
+                "date": "2025-05-22",
+                "price": 84999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Stunning display and great sound. Very versatile.",
+              "date": "2025-05-25",
+              "rating": 4.6,
+              "title": "Premium Convertible",
+              "user": "user_110"
+            }
+          ],
+          "similarProducts": [
+            "laptop_002"
+          ],
+          "specs": {
+            "battery": "10 hours",
+            "graphics": "AMD Radeon Graphics",
+            "os": "Windows 11 Home",
+            "processor": "AMD Ryzen 7 5700U",
+            "ram": "16GB DDR4",
+            "screenSize": "15.6 inch",
+            "storage": "512GB SSD"
+          },
+          "tags": [
+            "Premium",
+            "Convertible",
+            "Work",
+            "Entertainment"
+          ]
+        },
+        "laptop_009": {
+          "brand": "Dell",
+          "features": [
+            "OLED Display",
+            "Alienware Cryo-Tech Cooling",
+            "Customizable RGB Keyboard"
+          ],
+          "name": "Alienware m15 R7",
+          "price": {
+            "currency": "INR",
+            "current": 169999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 175999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 169999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Top-tier performance for all demanding games. The OLED screen is amazing.",
+              "date": "2025-05-17",
+              "rating": 4.9,
+              "title": "Ultimate Gaming Machine",
+              "user": "user_111"
+            }
+          ],
+          "similarProducts": [
+            "laptop_005"
+          ],
+          "specs": {
+            "battery": "3 hours",
+            "graphics": "NVIDIA GeForce RTX 3070",
+            "os": "Windows 11 Home",
+            "processor": "Intel Core i7-12700H",
+            "ram": "16GB DDR5",
+            "screenSize": "15.6 inch",
+            "storage": "1TB NVMe SSD"
+          },
+          "tags": [
+            "Gaming",
+            "High Performance",
+            "Premium"
+          ]
+        },
+        "laptop_010": {
+          "brand": "MSI",
+          "features": [
+            "Thin Bezel Design",
+            "Cooler Boost 5",
+            "Dragon Center"
+          ],
+          "name": "MSI GF63 Thin 11UC",
+          "price": {
+            "currency": "INR",
+            "current": 69999,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 74999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 69999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Good entry-level gaming laptop. Lightweight for its class.",
+              "date": "2025-05-12",
+              "rating": 4.2,
+              "title": "Decent Gaming Performance",
+              "user": "user_112"
+            }
+          ],
+          "similarProducts": [
+            "laptop_004"
+          ],
+          "specs": {
+            "battery": "4 hours",
+            "graphics": "NVIDIA GeForce RTX 3050",
+            "os": "Windows 10 Home (Upgradeable to 11)",
+            "processor": "Intel Core i5-11400H",
+            "ram": "8GB DDR4",
+            "screenSize": "15.6 inch",
+            "storage": "512GB NVMe SSD"
+          },
+          "tags": [
+            "Gaming",
+            "Budget",
+            "Windows"
+          ]
+        },
+        "laptop_011": {
+          "brand": "Samsung",
+          "features": [
+            "AMOLED Display",
+            "S Pen Included",
+            "Galaxy Ecosystem Integration"
+          ],
+          "name": "Samsung Galaxy Book2 Pro 360",
+          "price": {
+            "currency": "INR",
+            "current": 109999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 114999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 109999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Beautiful screen and the S Pen is very responsive. Great for creative work.",
+              "date": "2025-05-28",
+              "rating": 4.7,
+              "title": "Stunning Display, Versatile Design",
+              "user": "user_113"
+            }
+          ],
+          "similarProducts": [
+            "laptop_008"
+          ],
+          "specs": {
+            "battery": "12 hours",
+            "graphics": "Intel Iris Xe Graphics",
+            "os": "Windows 11 Home",
+            "processor": "Intel Core i7-1260P",
+            "ram": "16GB LPDDR5",
+            "screenSize": "15.6 inch",
+            "storage": "512GB NVMe SSD"
+          },
+          "tags": [
+            "Premium",
+            "Convertible",
+            "Stylus",
+            "AMOLED"
+          ]
+        }
+      }
+    },
+    "Mobile": {
+      "products": {
+        "mobile_001": {
+          "brand": "Samsung",
+          "features": [
+            "5G",
+            "Fast Charging"
+          ],
+          "name": "Samsung Galaxy M14",
+          "price": {
+            "currency": "INR",
+            "current": 12999,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 13999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 12999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Battery life is insane!",
+              "date": "2025-05-15",
+              "rating": 4,
+              "title": "Solid for price",
+              "user": "user_103"
+            }
+          ],
+          "similarProducts": [
+            "mobile_002"
+          ],
+          "specs": {
+            "battery": "6000mAh",
+            "camera": "50MP + 2MP + 2MP",
+            "display": "6.6-inch PLS LCD",
+            "os": "Android 13",
+            "processor": "Exynos 1330",
+            "ram": "6GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Budget",
+            "Battery",
+            "5G"
+          ]
+        },
+        "mobile_002": {
+          "brand": "Xiaomi",
+          "features": [
+            "AMOLED",
+            "5G",
+            "Fast Charging"
+          ],
+          "name": "Redmi Note 12 5G",
+          "price": {
+            "currency": "INR",
+            "current": 13999,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 14999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 13999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Very bright and smooth display.",
+              "date": "2025-05-22",
+              "rating": 4.2,
+              "title": "Great screen",
+              "user": "user_104"
+            }
+          ],
+          "similarProducts": [
+            "mobile_001"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "48MP + 2MP",
+            "display": "6.67-inch AMOLED",
+            "os": "MIUI 14 (Android 13)",
+            "processor": "Snapdragon 4 Gen 1",
+            "ram": "6GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Display",
+            "Gaming",
+            "Camera"
+          ]
+        },
+        "mobile_003": {
+          "brand": "OnePlus",
+          "features": [
+            "OxygenOS",
+            "Flagship Camera",
+            "SuperVOOC Charging"
+          ],
+          "name": "OnePlus 11 5G",
+          "price": {
+            "currency": "INR",
+            "current": 54999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 56999
+              },
+              {
+                "date": "2025-05-28",
+                "price": 54999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Blazing fast performance and stunning photos.",
+              "date": "2025-05-29",
+              "rating": 4.7,
+              "title": "Premium Experience",
+              "user": "user_114"
+            }
+          ],
+          "similarProducts": [
+            "mobile_004"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "50MP + 48MP + 32MP",
+            "display": "6.7-inch QHD+ AMOLED",
+            "os": "OxygenOS 13 (Android 13)",
+            "processor": "Snapdragon 8 Gen 2",
+            "ram": "8GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Flagship",
+            "Gaming",
+            "Camera",
+            "5G"
+          ]
+        },
+        "mobile_004": {
+          "brand": "Apple",
+          "features": [
+            "A16 Bionic Chip",
+            "Dynamic Island",
+            "ProRes Video"
+          ],
+          "name": "iPhone 14 Pro Max",
+          "price": {
+            "currency": "INR",
+            "current": 129900,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 134900
+              },
+              {
+                "date": "2025-05-15",
+                "price": 129900
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Best camera on a phone, and the Dynamic Island is innovative.",
+              "date": "2025-05-18",
+              "rating": 4.9,
+              "title": "Photography Powerhouse",
+              "user": "user_115"
+            }
+          ],
+          "similarProducts": [
+            "mobile_003"
+          ],
+          "specs": {
+            "battery": "4323mAh",
+            "camera": "48MP + 12MP + 12MP",
+            "display": "6.7-inch Super Retina XDR OLED",
+            "os": "iOS 16",
+            "processor": "A16 Bionic",
+            "ram": "6GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Flagship",
+            "Camera",
+            "iOS",
+            "Premium"
+          ]
+        },
+        "mobile_005": {
+          "brand": "Google",
+          "features": [
+            "Tensor G2 Chip",
+            "Magic Eraser",
+            "Pure Android Experience"
+          ],
+          "name": "Google Pixel 7 Pro",
+          "price": {
+            "currency": "INR",
+            "current": 84999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 89999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 84999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Amazing camera, especially for portraits and low light.",
+              "date": "2025-05-26",
+              "rating": 4.8,
+              "title": "Best Android Camera",
+              "user": "user_116"
+            }
+          ],
+          "similarProducts": [
+            "mobile_003"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "50MP + 12MP + 48MP",
+            "display": "6.7-inch LTPO AMOLED",
+            "os": "Android 13",
+            "processor": "Google Tensor G2",
+            "ram": "12GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Flagship",
+            "Camera",
+            "Android",
+            "AI Features"
+          ]
+        },
+        "mobile_006": {
+          "brand": "Realme",
+          "features": [
+            "120Hz Display",
+            "Dimensity 1080 Processor",
+            "Slim Design"
+          ],
+          "name": "Realme 10 Pro+ 5G",
+          "price": {
+            "currency": "INR",
+            "current": 25999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 27999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 25999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Great display and decent performance for the price.",
+              "date": "2025-05-12",
+              "rating": 4.3,
+              "title": "Value for Money",
+              "user": "user_117"
+            }
+          ],
+          "similarProducts": [
+            "mobile_002"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "108MP + 8MP + 2MP",
+            "display": "6.7-inch AMOLED Curved",
+            "os": "Realme UI 4.0 (Android 13)",
+            "processor": "Dimensity 1080 5G",
+            "ram": "6GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Mid-range",
+            "5G",
+            "Display",
+            "Camera"
+          ]
+        },
+        "mobile_007": {
+          "brand": "POCO",
+          "features": [
+            "Snapdragon 8+ Gen 1",
+            "LiquidCool Technology 2.0",
+            "AMOLED Display"
+          ],
+          "name": "POCO F5",
+          "price": {
+            "currency": "INR",
+            "current": 29999,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 31999
+              },
+              {
+                "date": "2025-05-05",
+                "price": 29999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Unbeatable performance for the price. Excellent for gaming.",
+              "date": "2025-05-07",
+              "rating": 4.6,
+              "title": "Gaming King",
+              "user": "user_118"
+            }
+          ],
+          "similarProducts": [
+            "mobile_006"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "64MP + 8MP + 2MP",
+            "display": "6.67-inch AMOLED",
+            "os": "MIUI 14 (Android 13)",
+            "processor": "Snapdragon 8+ Gen 1",
+            "ram": "8GB",
+            "storage": "256GB"
+          },
+          "tags": [
+            "Gaming",
+            "Performance",
+            "5G",
+            "Value"
+          ]
+        },
+        "mobile_008": {
+          "brand": "Vivo",
+          "features": [
+            "Slim Design",
+            "OIS Camera",
+            "Funtouch OS"
+          ],
+          "name": "Vivo V27 5G",
+          "price": {
+            "currency": "INR",
+            "current": 32999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 34999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 32999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Great for selfies and video calls, sleek look.",
+              "date": "2025-05-22",
+              "rating": 4.4,
+              "title": "Stylish and Camera-focused",
+              "user": "user_119"
+            }
+          ],
+          "similarProducts": [
+            "mobile_006"
+          ],
+          "specs": {
+            "battery": "4600mAh",
+            "camera": "50MP (OIS) + 8MP + 2MP",
+            "display": "6.78-inch AMOLED Curved",
+            "os": "Funtouch OS 13 (Android 13)",
+            "processor": "Dimensity 8200",
+            "ram": "8GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Camera",
+            "Design",
+            "Mid-range",
+            "5G"
+          ]
+        },
+        "mobile_009": {
+          "brand": "OPPO",
+          "features": [
+            "MariSilicon X NPU",
+            "Hasselblad Camera",
+            "Flagship Design"
+          ],
+          "name": "OPPO Find X5 Pro",
+          "price": {
+            "currency": "INR",
+            "current": 79999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 84999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 79999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "The camera system is truly exceptional, especially for videos.",
+              "date": "2025-05-27",
+              "rating": 4.8,
+              "title": "Pro-level Camera Phone",
+              "user": "user_120"
+            }
+          ],
+          "similarProducts": [
+            "mobile_004"
+          ],
+          "specs": {
+            "battery": "5000mAh",
+            "camera": "50MP + 50MP + 13MP",
+            "display": "6.7-inch AMOLED LTPO",
+            "os": "ColorOS 13 (Android 13)",
+            "processor": "Snapdragon 8 Gen 1",
+            "ram": "12GB",
+            "storage": "256GB"
+          },
+          "tags": [
+            "Flagship",
+            "Camera",
+            "Photography",
+            "Premium"
+          ]
+        },
+        "mobile_010": {
+          "brand": "Nothing",
+          "features": [
+            "Glyph Interface",
+            "Unique Design",
+            "Wireless Charging"
+          ],
+          "name": "Nothing Phone (1)",
+          "price": {
+            "currency": "INR",
+            "current": 27999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 29999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 27999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "The Glyph Interface is a cool gimmick and the phone feels premium.",
+              "date": "2025-05-17",
+              "rating": 4.1,
+              "title": "Standout Design",
+              "user": "user_121"
+            }
+          ],
+          "similarProducts": [
+            "mobile_006"
+          ],
+          "specs": {
+            "battery": "4500mAh",
+            "camera": "50MP + 50MP",
+            "display": "6.55-inch OLED",
+            "os": "Nothing OS (Android 13)",
+            "processor": "Snapdragon 778G+",
+            "ram": "8GB",
+            "storage": "128GB"
+          },
+          "tags": [
+            "Unique Design",
+            "Mid-range",
+            "Android",
+            "Wireless Charging"
+          ]
+        },
+        "mobile_011": {
+          "brand": "Samsung",
+          "features": [
+            "Foldable Display",
+            "S Pen Support",
+            "Multi-tasking"
+          ],
+          "name": "Samsung Galaxy Z Fold4",
+          "price": {
+            "currency": "INR",
+            "current": 149999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 154999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 149999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "The ultimate productivity device. Transforms how I work.",
+              "date": "2025-05-22",
+              "rating": 4.6,
+              "title": "Innovative Productivity",
+              "user": "user_122"
+            }
+          ],
+          "similarProducts": [],
+          "specs": {
+            "battery": "4400mAh",
+            "camera": "50MP + 12MP + 10MP",
+            "display": "7.6-inch Foldable Dynamic AMOLED 2X",
+            "os": "Android 13",
+            "processor": "Snapdragon 8+ Gen 1",
+            "ram": "12GB",
+            "storage": "256GB"
+          },
+          "tags": [
+            "Foldable",
+            "Premium",
+            "Productivity",
+            "Flagship"
+          ]
+        }
+      }
+    },
+    "TV": {
+      "products": {
+        "tv_001": {
+          "brand": "LG",
+          "features": [
+            "AI Sound",
+            "HDR10",
+            "ThinQ AI"
+          ],
+          "name": "LG 43 inch 4K UHD Smart TV",
+          "price": {
+            "current": 28999,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 31999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 28999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_002"
+          ],
+          "specs": {
+            "display": "43-inch 4K UHD",
+            "os": "WebOS",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "YouTube",
+              "Netflix",
+              "Alexa"
+            ]
+          },
+          "tags": [
+            "4K",
+            "SmartTV",
+            "Streaming"
+          ]
+        },
+        "tv_002": {
+          "brand": "Samsung",
+          "features": [
+            "PurColor",
+            "Crystal Processor 4K"
+          ],
+          "name": "Samsung Crystal iSmart 43 inch 4K",
+          "price": {
+            "current": 30999,
+            "priceHistory": [
+              {
+                "date": "2025-05-10",
+                "price": 32999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 30999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_001"
+          ],
+          "specs": {
+            "display": "43-inch 4K UHD",
+            "os": "Tizen",
+            "ports": "3 HDMI, 1 USB",
+            "refreshRate": "50Hz",
+            "smartFeatures": [
+              "Netflix",
+              "Prime",
+              "Voice Assistant"
+            ]
+          },
+          "tags": [
+            "4K",
+            "VoiceControl",
+            "Smart"
+          ]
+        },
+        "tv_003": {
+          "brand": "Sony",
+          "features": [
+            "XR Cognitive Processor",
+            "Google TV",
+            "Bravia Core"
+          ],
+          "name": "Sony Bravia XR A80K 55 inch OLED 4K",
+          "price": {
+            "current": 139990,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 149990
+              },
+              {
+                "date": "2025-05-28",
+                "price": 139990
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_004"
+          ],
+          "specs": {
+            "display": "55-inch OLED 4K UHD",
+            "os": "Google TV",
+            "ports": "4 HDMI (2x HDMI 2.1), 2 USB",
+            "refreshRate": "120Hz",
+            "smartFeatures": [
+              "Netflix",
+              "YouTube",
+              "Chromecast built-in",
+              "Google Assistant"
+            ]
+          },
+          "tags": [
+            "OLED",
+            "Premium",
+            "Gaming",
+            "SmartTV"
+          ]
+        },
+        "tv_004": {
+          "brand": "LG",
+          "features": [
+            "α9 Gen5 AI Processor 4K",
+            "Dolby Vision IQ",
+            "Game Optimizer"
+          ],
+          "name": "LG C2 55 inch OLED 4K",
+          "price": {
+            "current": 129990,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 139990
+              },
+              {
+                "date": "2025-05-15",
+                "price": 129990
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_003"
+          ],
+          "specs": {
+            "display": "55-inch OLED 4K UHD",
+            "os": "WebOS 22",
+            "ports": "4 HDMI (HDMI 2.1), 3 USB",
+            "refreshRate": "120Hz",
+            "smartFeatures": [
+              "Netflix",
+              "Prime Video",
+              "Disney+",
+              "Alexa built-in"
+            ]
+          },
+          "tags": [
+            "OLED",
+            "Gaming",
+            "Premium",
+            "SmartTV"
+          ]
+        },
+        "tv_005": {
+          "brand": "Xiaomi",
+          "features": [
+            "PatchWall UI",
+            "Dolby Audio",
+            "Vivid Picture Engine"
+          ],
+          "name": "Xiaomi Smart TV X Pro 55 inch 4K",
+          "price": {
+            "current": 49999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 52999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 49999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_001"
+          ],
+          "specs": {
+            "display": "55-inch 4K UHD",
+            "os": "Android TV 11",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "PatchWall",
+              "Google Assistant",
+              "Chromecast"
+            ]
+          },
+          "tags": [
+            "Budget",
+            "4K",
+            "SmartTV",
+            "AndroidTV"
+          ]
+        },
+        "tv_006": {
+          "brand": "TCL",
+          "features": [
+            "Mini LED",
+            "QLED",
+            "Onkyo Audio"
+          ],
+          "name": "TCL C835 Mini LED 65 inch 4K",
+          "price": {
+            "current": 99999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 105999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 99999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_003"
+          ],
+          "specs": {
+            "display": "65-inch Mini LED 4K UHD",
+            "os": "Google TV",
+            "ports": "4 HDMI (2x HDMI 2.1), 2 USB",
+            "refreshRate": "120Hz",
+            "smartFeatures": [
+              "Google Assistant",
+              "Hands-free Voice Control",
+              "Netflix"
+            ]
+          },
+          "tags": [
+            "MiniLED",
+            "QLED",
+            "Premium",
+            "Gaming"
+          ]
+        },
+        "tv_007": {
+          "brand": "Vu",
+          "features": [
+            "Glo Panel",
+            "Built-in Soundbar",
+            "Filmmaker Mode"
+          ],
+          "name": "Vu GloLED 50 inch 4K Smart TV",
+          "price": {
+            "current": 37999,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 39999
+              },
+              {
+                "date": "2025-05-05",
+                "price": 37999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_005"
+          ],
+          "specs": {
+            "display": "50-inch 4K UHD",
+            "os": "Android TV 11",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "Google Assistant",
+              "Netflix",
+              "Prime Video"
+            ]
+          },
+          "tags": [
+            "Budget",
+            "4K",
+            "AndroidTV",
+            "Soundbar"
+          ]
+        },
+        "tv_008": {
+          "brand": "Hisense",
+          "features": [
+            "UHD AI Upscaler",
+            "Dolby Vision",
+            "Voice Remote"
+          ],
+          "name": "Hisense A6H Series 55 inch 4K UHD Smart TV",
+          "price": {
+            "current": 39999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 42999
+              },
+              {
+                "date": "2025-05-22",
+                "price": 39999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_005"
+          ],
+          "specs": {
+            "display": "55-inch 4K UHD",
+            "os": "Google TV",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "Google Assistant",
+              "Chromecast built-in",
+              "Netflix"
+            ]
+          },
+          "tags": [
+            "Budget",
+            "4K",
+            "GoogleTV",
+            "VoiceControl"
+          ]
+        },
+        "tv_009": {
+          "brand": "Panasonic",
+          "features": [
+            "Hexa Chroma Drive",
+            "Dolby Atmos",
+            "My Home Screen"
+          ],
+          "name": "Panasonic TH-55LX650DX 55 inch 4K Smart TV",
+          "price": {
+            "current": 49999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 54999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 49999
+              }
+            ]
+          },
+          "similarProducts": [
+            "tv_002"
+          ],
+          "specs": {
+            "display": "55-inch 4K UHD",
+            "os": "Android TV",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "Google Assistant",
+              "Netflix",
+              "YouTube"
+            ]
+          },
+          "tags": [
+            "4K",
+            "SmartTV",
+            "Audio"
+          ]
+        },
+        "tv_010": {
+          "brand": "OnePlus",
+          "features": [
+            "Gamma Engine",
+            "Dynaudio",
+            "Connect Ecosystem"
+          ],
+          "name": "OnePlus TV Y1S Pro 50 inch 4K",
+          "price": {
+            "current": 32999,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 34999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 32999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Good picture quality for the price and seamless integration with my OnePlus phone.",
+              "date": "2025-05-12",
+              "rating": 4.0,
+              "title": "Great Ecosystem Integration",
+              "user": "user_123"
+            }
+          ],
+          "similarProducts": [
+            "tv_007"
+          ],
+          "specs": {
+            "display": "50-inch 4K UHD",
+            "os": "Android TV 10",
+            "ports": "3 HDMI, 2 USB",
+            "refreshRate": "60Hz",
+            "smartFeatures": [
+              "Google Assistant",
+              "OnePlus Connect",
+              "Netflix"
+            ]
+          },
+          "tags": [
+            "4K",
+            "SmartTV",
+            "AndroidTV",
+            "Budget"
+          ]
+        },
+        "tv_011": {
+          "brand": "Samsung",
+          "features": [
+            "The Frame Design",
+            "Art Mode",
+            "Matte Display"
+          ],
+          "name": "Samsung The Frame 55 inch 4K Smart TV",
+          "price": {
+            "current": 89999,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 94999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 89999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Looks incredible on the wall, like a real painting. The picture quality is also excellent.",
+              "date": "2025-05-28",
+              "rating": 4.8,
+              "title": "Artistic and Smart",
+              "user": "user_124"
+            }
+          ],
+          "similarProducts": [],
+          "specs": {
+            "display": "55-inch QLED 4K UHD",
+            "os": "Tizen",
+            "ports": "4 HDMI, 2 USB",
+            "refreshRate": "100Hz",
+            "smartFeatures": [
+              "Art Mode",
+              "Voice Assistant",
+              "SmartThings App"
+            ]
+          },
+          "tags": [
+            "Design",
+            "QLED",
+            "SmartTV",
+            "Premium"
+          ]
+        }
+      }
+    },
+    "Watch": {
+      "products": {
+        "watch_001": {
+          "brand": "Noise",
+          "features": [
+            "150 Watch Faces",
+            "Smart Notifications"
+          ],
+          "name": "Noise ColorFit Pulse 2",
+          "price": {
+            "current": 1299,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 1499
+              },
+              {
+                "date": "2025-05-28",
+                "price": 1299
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_002"
+          ],
+          "specs": {
+            "battery": "7 days",
+            "display": "1.8-inch TFT",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Steps"
+            ],
+            "waterResistant": "IP68"
+          },
+          "tags": [
+            "Fitness",
+            "Budget"
+          ]
+        },
+        "watch_002": {
+          "brand": "Fire-Boltt",
+          "features": [
+            "Voice Assistant",
+            "Bluetooth Calling"
+          ],
+          "name": "Fire-Boltt Phoenix",
+          "price": {
+            "current": 1799,
+            "priceHistory": [
+              {
+                "date": "2025-05-01",
+                "price": 1999
+              },
+              {
+                "date": "2025-05-25",
+                "price": 1799
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_001"
+          ],
+          "specs": {
+            "battery": "5 days",
+            "display": "1.3-inch AMOLED",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Sleep"
+            ],
+            "waterResistant": "IP67"
+          },
+          "tags": [
+            "Smart",
+            "Fitness",
+            "Calling"
+          ]
+        },
+        "watch_003": {
+          "brand": "Amazfit",
+          "features": [
+            "GPS Built-in",
+            "Long Battery Life",
+            "BioTracker PPG sensor"
+          ],
+          "name": "Amazfit Bip 3 Pro",
+          "price": {
+            "current": 3499,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 3999
+              },
+              {
+                "date": "2025-05-20",
+                "price": 3499
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_004"
+          ],
+          "specs": {
+            "battery": "14 days",
+            "display": "1.69-inch LCD",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Stress",
+              "Sleep",
+              "GPS"
+            ],
+            "waterResistant": "5 ATM"
+          },
+          "tags": [
+            "Fitness",
+            "GPS",
+            "Battery",
+            "Outdoor"
+          ]
+        },
+        "watch_004": {
+          "brand": "Garmin",
+          "features": [
+            "Advanced Fitness Tracking",
+            "Body Battery Energy Monitor",
+            "Music Storage"
+          ],
+          "name": "Garmin Forerunner 255 Music",
+          "price": {
+            "current": 34990,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 37990
+              },
+              {
+                "date": "2025-05-28",
+                "price": 34990
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_003"
+          ],
+          "specs": {
+            "battery": "14 days (Smartwatch mode)",
+            "display": "1.3-inch MIP",
+            "healthTracking": [
+              "HRV Status",
+              "Running Dynamics",
+              "SpO2",
+              "GPS"
+            ],
+            "waterResistant": "5 ATM"
+          },
+          "tags": [
+            "Running",
+            "Fitness",
+            "Premium",
+            "GPS"
+          ]
+        },
+        "watch_005": {
+          "brand": "Samsung",
+          "features": [
+            "Wear OS Powered by Samsung",
+            "BIA Sensor",
+            "LTE Connectivity"
+          ],
+          "name": "Samsung Galaxy Watch5",
+          "price": {
+            "current": 27999,
+            "priceHistory": [
+              {
+                "date": "2025-04-05",
+                "price": 29999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 27999
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_006"
+          ],
+          "specs": {
+            "battery": "40 hours",
+            "display": "1.2-inch Super AMOLED",
+            "healthTracking": [
+              "ECG",
+              "BP Monitor",
+              "Body Composition",
+              "SpO2"
+            ],
+            "waterResistant": "5 ATM"
+          },
+          "tags": [
+            "Premium",
+            "Smart",
+            "Health",
+            "Android"
+          ]
+        },
+        "watch_006": {
+          "brand": "Apple",
+          "features": [
+            "Always-On Retina Display",
+            "Fall Detection",
+            "Emergency SOS"
+          ],
+          "name": "Apple Watch SE (2nd Gen)",
+          "price": {
+            "current": 29900,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 31900
+              },
+              {
+                "date": "2025-05-20",
+                "price": 29900
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_005"
+          ],
+          "specs": {
+            "battery": "18 hours",
+            "display": "Retina LTPO OLED",
+            "healthTracking": [
+              "Heart Rate",
+              "Activity Tracking",
+              "Sleep Stages"
+            ],
+            "waterResistant": "50m"
+          },
+          "tags": [
+            "Premium",
+            "Smart",
+            "iOS",
+            "Safety"
+          ]
+        },
+        "watch_007": {
+          "brand": "Fitbit",
+          "features": [
+            "Daily Readiness Score",
+            "EDA Scan for Stress Management",
+            "Skin Temperature Sensor"
+          ],
+          "name": "Fitbit Sense 2",
+          "price": {
+            "current": 22999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 24999
+              },
+              {
+                "date": "2025-05-10",
+                "price": 22999
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_005"
+          ],
+          "specs": {
+            "battery": "6+ days",
+            "display": "AMOLED",
+            "healthTracking": [
+              "ECG",
+              "Stress",
+              "SpO2",
+              "Heart Rate",
+              "Sleep"
+            ],
+            "waterResistant": "50m"
+          },
+          "tags": [
+            "Health",
+            "Fitness",
+            "Smart",
+            "Stress Management"
+          ]
+        },
+        "watch_008": {
+          "brand": "Redmi",
+          "features": [
+            "Built-in GPS",
+            "Magnetic Charging",
+            "Bluetooth Calling"
+          ],
+          "name": "Redmi Watch 3 Active",
+          "price": {
+            "current": 2999,
+            "priceHistory": [
+              {
+                "date": "2025-04-15",
+                "price": 3499
+              },
+              {
+                "date": "2025-05-05",
+                "price": 2999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Good budget smartwatch with calling feature.",
+              "date": "2025-05-07",
+              "rating": 3.8,
+              "title": "Affordable Calling Watch",
+              "user": "user_125"
+            }
+          ],
+          "similarProducts": [
+            "watch_002"
+          ],
+          "specs": {
+            "battery": "12 days",
+            "display": "1.83-inch LCD",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Sleep"
+            ],
+            "waterResistant": "5 ATM"
+          },
+          "tags": [
+            "Budget",
+            "Calling",
+            "Fitness"
+          ]
+        },
+        "watch_009": {
+          "brand": "Fossil",
+          "features": [
+            "Wear OS by Google",
+            "Snapdragon Wear 4100+",
+            "Fast Charging"
+          ],
+          "name": "Fossil Gen 6 Smartwatch",
+          "price": {
+            "current": 23995,
+            "priceHistory": [
+              {
+                "date": "2025-04-01",
+                "price": 25995
+              },
+              {
+                "date": "2025-05-22",
+                "price": 23995
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_005"
+          ],
+          "specs": {
+            "battery": "24+ hours (Extended Mode)",
+            "display": "1.28-inch AMOLED",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Fitness Tracking"
+            ],
+            "waterResistant": "3 ATM"
+          },
+          "tags": [
+            "Fashion",
+            "Smart",
+            "Wear OS",
+            "Premium"
+          ]
+        },
+        "watch_010": {
+          "brand": "Huawei",
+          "features": [
+            "TruSeen 5.0+ Heart Rate Monitoring",
+            "TruSleep 2.0 Sleep Tracking",
+            "Two-week Battery Life"
+          ],
+          "name": "Huawei Watch GT 3 Pro",
+          "price": {
+            "current": 38999,
+            "priceHistory": [
+              {
+                "date": "2025-04-10",
+                "price": 41999
+              },
+              {
+                "date": "2025-05-15",
+                "price": 38999
+              }
+            ]
+          },
+          "similarProducts": [
+            "watch_004"
+          ],
+          "specs": {
+            "battery": "14 days",
+            "display": "1.43-inch AMOLED",
+            "healthTracking": [
+              "ECG",
+              "Arterial Stiffness Detection",
+              "SpO2",
+              "Heart Rate"
+            ],
+            "waterResistant": "5 ATM"
+          },
+          "tags": [
+            "Premium",
+            "Health",
+            "Fitness",
+            "Battery"
+          ]
+        },
+        "watch_011": {
+          "brand": "Realme",
+          "features": [
+            "Large Display",
+            "AIoT Control Center",
+            "Magnetic Charging"
+          ],
+          "name": "Realme Watch 3 Pro",
+          "price": {
+            "current": 4999,
+            "priceHistory": [
+              {
+                "date": "2025-04-20",
+                "price": 5499
+              },
+              {
+                "date": "2025-05-10",
+                "price": 4999
+              }
+            ]
+          },
+          "reviews": [
+            {
+              "comment": "Nice big screen and good for tracking workouts.",
+              "date": "2025-05-12",
+              "rating": 4.0,
+              "title": "Solid Mid-Range Watch",
+              "user": "user_126"
+            }
+          ],
+          "similarProducts": [
+            "watch_003"
+          ],
+          "specs": {
+            "battery": "10 days",
+            "display": "1.78-inch AMOLED",
+            "healthTracking": [
+              "SpO2",
+              "Heart Rate",
+              "Stress",
+              "Sleep"
+            ],
+            "waterResistant": "IP68"
+          },
+          "tags": [
+            "Fitness",
+            "Budget",
+            "Smart"
+          ]
+        }
+      }
+    }
+  }
+}

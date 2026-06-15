@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Environment Variables
+.envvenv/
+node_modules/
+.DS_Store
+__pycache__/
+.env
+aura_chatbot/project/backend/aura_firebase_integration.json
